@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ShopSphere — discover everyday essentials and modern tech.">
+  <title>ShopSphere | Discover More</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="top-strip">Free shipping on orders over ₹999 <span>•</span> Easy 7-day returns</div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="ShopSphere home">shop<span>sphere</span><b>.</b></a>
+    <form class="search" id="searchForm">
+      <span class="search-icon">⌕</span>
+      <input id="searchInput" type="search" placeholder="Search for products, brands and more..." aria-label="Search products">
+      <button type="submit">Search</button>
+    </form>
+    <div class="header-actions">
+      <button class="icon-action" id="accountBtn" aria-label="Account"><span>♙</span><small>Account</small></button>
+      <button class="icon-action cart-trigger" id="cartBtn" aria-label="Shopping cart"><span>🛒</span><small>Cart</small><i id="cartCount">0</i></button>
+    </div>
+  </header>
+
+  <nav class="category-nav" aria-label="Product categories">
+    <button class="nav-category active" data-category="All">All products</button>
+    <button class="nav-category" data-category="Electronics">Electronics</button>
+    <button class="nav-category" data-category="Fashion">Fashion</button>
+    <button class="nav-category" data-category="Home">Home & living</button>
+    <button class="nav-category" data-category="Accessories">Accessories</button>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">THE EVERYDAY EDIT · 2026</p>
+        <h1>Good finds.<br><em>Great prices.</em></h1>
+        <p class="hero-description">Thoughtful picks for your everyday life. Discover the things you’ll love, all in one place.</p>
+        <a href="#shop" class="primary-btn">Explore collection <span>↗</span></a>
+        <div class="hero-note"><span class="spark">✳</span> Curated for your kind of everyday.</div>
+      </div>
+      <div class="hero-art" aria-label="Featured shopping collection">
+        <div class="hero-circle"></div>
+        <div class="hero-label">NEW<br>SEASON</div>
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30b?w=900&q=85" alt="Premium wireless headphones">
+        <div class="floating-card"><span>✦</span><div><strong>Made for more</strong><small>Explore the latest edit</small></div></div>
+      </div>
+    </section>
+
+    <section class="benefits" aria-label="Shopping benefits">
+      <div><span>↗</span><p><strong>Fast delivery</strong><small>Across India</small></p></div>
+      <div><span>◇</span><p><strong>Secure checkout</strong><small>Shop with confidence</small></p></div>
+      <div><span>↺</span><p><strong>Easy returns</strong><small>7-day return window</small></p></div>
+      <div><span>♡</span><p><strong>Made for you</strong><small>Handpicked essentials</small></p></div>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">YOUR NEXT FAVOURITE</p><h2>Explore the collection<span>.</span></h2></div>
+        <div class="result-tools"><span id="resultCount">8 products</span><select id="sortSelect" aria-label="Sort products"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></div>
+      </div>
+      <div class="chips" id="chips">
+        <button class="chip selected" data-category="All">All</button>
+        <button class="chip" data-category="Electronics">Electronics</button>
+        <button class="chip" data-category="Fashion">Fashion</button>
+        <button class="chip" data-category="Home">Home</button>
+        <button class="chip" data-category="Accessories">Accessories</button>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+      <p class="empty-state" id="emptyState" hidden>No products found. Try another search.</p>
+    </section>
+    <section class="newsletter">
+      <div><p class="eyebrow">A LITTLE SOMETHING GOOD</p><h2>Good things, straight to your inbox.</h2><p>Get first dibs on new arrivals and special offers.</p></div>
+      <form id="newsletterForm"><input type="email" placeholder="Your email address" required aria-label="Email address"><button type="submit">Sign me up ↗</button></form>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#">shop<span>sphere</span><b>.</b></a><p>© 2026 ShopSphere. A student portfolio project.</p><a href="#shop">Back to top ↑</a></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-head"><div><p class="eyebrow">YOUR BAG</p><h2>Shopping cart</h2></div><button id="closeCart" class="close-btn" aria-label="Close cart">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-bottom"><div class="subtotal"><span>Subtotal</span><strong id="subtotal">₹0</strong></div><p>Shipping and taxes calculated at checkout.</p><button id="checkoutBtn" class="checkout-btn">Continue to checkout <span>→</span></button><small class="demo-note">Demo checkout — no real payment is processed.</small></div>
+  </aside>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
