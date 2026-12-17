@@ -1,5 +1,5 @@
 const products = [
-  {id:1,name:"Studio Wireless Headphones",category:"Electronics",price:2499,old:3299,rating:"4.8 ★",tag:"BESTSELLER",image:"https://images.unsplash.com/photo-1505740420928-5e560c06d30b?w=700&q=80"},
+  {id:1,name:"Studio Wireless Headphones",category:"Electronics",price:2499,old:3299,rating:"4.8 ★",tag:"BESTSELLER",image:"headphone.png.jpg"},
   {id:2,name:"Everyday Classic Sneakers",category:"Fashion",price:1899,old:2499,rating:"4.7 ★",tag:"POPULAR",image:"https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=700&q=80"},
   {id:3,name:"Minimal Ceramic Vase",category:"Home",price:899,old:1199,rating:"4.6 ★",tag:"NEW",image:"https://images.unsplash.com/photo-1578500494198-246f612d3b3d?w=700&q=80"},
   {id:4,name:"Urban Everyday Backpack",category:"Accessories",price:1499,old:1999,rating:"4.8 ★",tag:"TRENDING",image:"https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=700&q=80"},
